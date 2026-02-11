@@ -1,0 +1,11 @@
+img {
+   width: 200px;
+   border-radius: 20px;
+}
+body {
+   text-align: center;
+   font-family: 'arial';
+   background: rgba(250, 232, 174, 0.603);
+   color: rgb(0, 0, 0);
+}
+
